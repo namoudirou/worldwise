@@ -1,0 +1,136 @@
+{
+  "cities": [
+    {
+      "id": "8f83",
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-11-18T20:46:52.012Z",
+      "notes": "",
+      "position": {
+        "lat": "40.00079396953218",
+        "lng": "-0.02042770385742188"
+      }
+    },
+    {
+      "id": "efa5",
+      "cityName": "Lome",
+      "country": "Togo",
+      "emoji": "🇹🇬",
+      "date": "2025-11-18T20:47:08.774Z",
+      "notes": "",
+      "position": {
+        "lat": "6.12929001661007",
+        "lng": "1.223258972167969"
+      }
+    },
+    {
+      "id": "5144",
+      "cityName": "Denu",
+      "country": "Ghana",
+      "emoji": "🇬🇭",
+      "date": "2025-11-18T20:47:15.437Z",
+      "notes": "",
+      "position": {
+        "lat": "6.138165306561804",
+        "lng": "1.1789703369140627"
+      }
+    },
+    {
+      "id": "b32e",
+      "cityName": "Toffo",
+      "country": "Benin",
+      "emoji": "🇧🇯",
+      "date": "2025-11-18T20:47:26.486Z",
+      "notes": "",
+      "position": {
+        "lat": "6.839169626342808",
+        "lng": "2.2192382812500004"
+      }
+    },
+    {
+      "id": "cd6c",
+      "cityName": "Niamey",
+      "country": "Niger (the)",
+      "emoji": "🇳🇪",
+      "date": "2025-11-18T20:48:14.109Z",
+      "notes": "",
+      "position": {
+        "lat": "13.581920900545857",
+        "lng": "2.2412109375000004"
+      }
+    },
+    {
+      "id": "fa93",
+      "cityName": "Kati",
+      "country": "Mali",
+      "emoji": "🇲🇱",
+      "date": "2025-11-18T20:48:29.164Z",
+      "notes": "",
+      "position": {
+        "lat": "12.640338306846802",
+        "lng": "-7.822265625000001"
+      }
+    },
+    {
+      "id": "a883",
+      "cityName": "Loglogo",
+      "country": "Kenya",
+      "emoji": "🇰🇪",
+      "date": "2025-11-18T20:49:33.957Z",
+      "notes": "",
+      "position": {
+        "lat": "1.7575368113083254",
+        "lng": "37.61718750000001"
+      }
+    },
+    {
+      "id": "ba8a",
+      "cityName": "Al Golid",
+      "country": "Sudan (the)",
+      "emoji": "🇸🇩",
+      "date": "2025-11-18T20:49:54.619Z",
+      "notes": "",
+      "position": {
+        "lat": "18.47960905583198",
+        "lng": "30.937500000000004"
+      }
+    },
+    {
+      "id": "81b5",
+      "cityName": "Ajdabiya",
+      "country": "Libya",
+      "emoji": "🇱🇾",
+      "date": "2025-11-18T20:50:03.107Z",
+      "notes": "",
+      "position": {
+        "lat": "27.52775820686191",
+        "lng": "21.093750000000004"
+      }
+    },
+    {
+      "id": "0eaa",
+      "cityName": "In Salah",
+      "country": "Algeria",
+      "emoji": "🇩🇿",
+      "date": "2025-11-18T20:50:13.630Z",
+      "notes": "",
+      "position": {
+        "lat": "28.459033019728068",
+        "lng": "3.1640625000000004"
+      }
+    },
+    {
+      "id": "5da7",
+      "cityName": "Borriol",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-11-19T20:56:16.027Z",
+      "notes": "",
+      "position": {
+        "lat": "40.031557734945046",
+        "lng": "-0.056819915771484375"
+      }
+    }
+  ]
+}
